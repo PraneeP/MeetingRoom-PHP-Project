@@ -1,0 +1,12 @@
+ALTER TABLE meeting_room ADD COLUMN image LONGBLOB;
+
+CREATE TABLE reserve_meeting_files (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    meeting_id INT NOT NULL,
+    file_name VARCHAR(255) NOT NULL,
+    file_size INT NOT NULL,
+    file_type VARCHAR(100) NOT NULL,
+    file_content LONGBLOB NOT NULL,
+    uploaded_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (meeting_id) REFERENCES reserve_meeting(id)
+);

@@ -1,0 +1,2 @@
+alter table reserve_meeting
+    add reason varchar(255) null;

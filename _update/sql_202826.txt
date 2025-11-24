@@ -1,0 +1,5 @@
+alter table reserve_meeting
+    add user_reserve varchar(255) null;
+
+alter table reserve_meeting
+    add user_last_update varchar(255) null;
